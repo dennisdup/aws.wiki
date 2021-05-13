@@ -7,12 +7,12 @@ After successful SSH into EC2 instance, we will follow the below steps to deploy
 * Access the application in browser
 
 ### Install NodeJS and NPM using nvm
-Install node version manager (nvm) by typing the following at the command line.
+Install node version manager (nvm) by typing the following at the command line.<br/>
 `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash`
-Activate nvm by typing the following at the command line.
+Activate nvm by typing the following at the command line.<br/>
 `. ~/.nvm/nvm.sh`
-Use nvm to install the latest version of Node.js by typing the following at the command line.
+Use nvm to install the latest version of Node.js by typing the following at the command line.<br/>
 `nvm install node`
-Test that node and npm are installed and running correctly by typing the following at the terminal:
-`node -v`
+Test that node and npm are installed and running correctly by typing the following at the terminal:<br/>
+`node -v`<br/>
 `npm -v`
