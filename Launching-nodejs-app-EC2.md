@@ -23,6 +23,6 @@ To install git, run below commands in the terminal window:<br/>
 `sudo yum install git` -y <br/> <br/>
 Just to verify if system has git installed or not, please run below command in terminal: <br/>
 `git — version` <br/>
-This command will print the git version in the terminal. <br/>
-Run below command to clone the code repository from Github: <br/>
+This command will print the git version in the terminal. <br/><br/>
+Go to var/www/html and Run below command to clone the code repository from Github <br/>
 `git clone https://github.com/your-repo.git` <br/>
