@@ -4,11 +4,18 @@
 
 * Confirm Add security group for HTTP/HTTPS
 
-* SSH into the instance, follow directions given when you click connect on AWS dashboard
+* SSH into the instance, follow directions given when you click connect on AWS dashboard <br/>
+Example: <br />
+`chmod 400 octo-key.pem`<br/>
+`ssh -i "sample-key.pem" ec2-user@ec2-00-000-000-00.us-east-2.compute.amazonaws.com`
 
-* Start the Apache Web Server 
+* Update server and install httpd
+`sudo yum update`<br/>
+`sudo yum install httpd -y`
+
+* Start the Apache Web Server <br/>
 `sudo service httpd start`
 
-* Make it so Apache Web Server runs on server boot 
+* Make it so Apache Web Server runs on server boot <br/>
 `sudo chkconfig httpd on`
 
