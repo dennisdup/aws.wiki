@@ -16,3 +16,13 @@ Use nvm to install the latest version of Node.js by typing the following at the 
 Test that node and npm are installed and running correctly by typing the following at the terminal:<br/>
 `node -v`<br/>
 `npm -v`<br/>
+
+### Install Git and clone repository from GitHub
+To install git, run below commands in the terminal window:<br/>
+`sudo yum update -y` <br/>
+`sudo yum install git` -y <br/> <br/>
+Just to verify if system has git installed or not, please run below command in terminal: <br/>
+`git — version` <br/>
+This command will print the git version in the terminal. <br/>
+Run below command to clone the code repository from Github: <br/>
+`git clone https://github.com/your-repo.git` <br/>
