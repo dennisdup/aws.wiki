@@ -18,6 +18,10 @@ Test that node and npm are installed and running correctly by typing the followi
 `npm -v`<br/>
 
 ### Install Git and clone repository from GitHub
+Set permissions for var/www/html/appfolder<br/>
+`sudo chgrp -R www /var/www/html/appfolder` <br/>
+`sudo chmod -R 777 /var/www/html/appfolder` <br/>
+
 To install git, run below commands in the terminal window:<br/>
 `sudo yum update -y` <br/>
 `sudo yum install git` -y <br/> <br/>
